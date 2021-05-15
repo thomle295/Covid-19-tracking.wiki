@@ -1,0 +1,1 @@
+![](https://github.com/thomle295/Covid-19-tracking/blob/main/diagram/diagram.png)
