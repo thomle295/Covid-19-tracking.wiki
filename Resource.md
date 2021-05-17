@@ -16,5 +16,8 @@ https://angular.io/tutorial/toh-pt0
 <h2>Angular API method</h2>
 https://angular.io/api
 
+<h2>MYSQL Workbench</h2>
+https://dev.mysql.com/downloads/workbench/
+
 <h2>Using Neo4j from Go</h2>
 https://neo4j.com/developer/go/
